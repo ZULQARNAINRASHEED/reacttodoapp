@@ -1,0 +1,195 @@
+.Todo-container {
+    background-color: aliceblue;
+    width: 95vw;
+    max-width: 800px;
+    height: auto;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 20px;
+}
+
+.text-center {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.input-container {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) minmax(100px, auto);
+    gap: 15px;
+    width: 95%;
+}
+
+.input-field {
+    padding: 15px;
+    font-size: 1rem;
+    background-color: aliceblue;
+    border-radius: 20px;
+    border: 2px solid rgb(192, 180, 180);
+    outline: none;
+}
+
+.submit-btn {
+    padding: 15px;
+    background-color:  rgb(228, 8, 8);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color:rgb(177, 16, 16);
+}
+
+.list-container {
+    padding: 20px;
+    max-height: 50vh;
+    border-radius: 20px;
+    width: 95%;
+    color: rgb(0, 0, 0);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: minmax(300px, 1fr);
+    gap: 15px;
+}
+
+.list-container ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.list-container ul li {
+    display: grid;
+    grid-template-columns: auto minmax(100px, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #f0f8ff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.list-container ul li input[type='checkbox'] {
+    height: 20px;
+    width: 20px;
+}
+
+.checkbox-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.delete-btn button {
+    font-size: 0.9rem;
+    background-color: rgb(228, 8, 8);
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.delete-btn button:hover {
+    background-color: rgb(177, 16, 16);
+}
+
+.clear-btn {
+    width: 100%;
+}
+
+.clear-all-btn {
+    background-color: rgb(210, 17, 17);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.clear-all-btn:hover {
+    background-color: rgb(165, 10, 10);
+}
+
+@media (max-width: 768px) {
+    .Todo-container {
+        width: 95vw;
+        padding: 20px;
+    }
+
+    .text-center {
+        font-size: 2rem;
+    }
+
+    .input-field, .submit-btn {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+
+    .list-container ul li {
+        font-size: 1rem;
+    }
+
+    .delete-btn button {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .input-container {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .input-field,
+    .submit-btn {
+        width: 100%;
+    }
+
+    .Todo-container {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .text-center {
+        font-size: 1.5rem;
+    }
+
+    .list-container {
+        padding: 10px;
+        max-height: 60vh;
+    }
+
+    .list-container ul li {
+        font-size: 0.95rem;
+        grid-template-columns: auto 1fr auto;
+        padding: 8px;
+    }
+
+    .delete-btn button {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+
+    .clear-all-btn {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+}
